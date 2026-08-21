@@ -1,3 +1,5 @@
+
+
 ---
 
 # Car Info Submission and Email Notification App
@@ -162,7 +164,7 @@ Here’s an example of a user input and the corresponding email output:
 
 Here are the details of the car in JSON format:
 
-```python
+```json
 {
     "car": {
         "body_type": "sedan",
